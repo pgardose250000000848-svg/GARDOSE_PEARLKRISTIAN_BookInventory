@@ -58,3 +58,4 @@ I also implemented the Custom Validation Messages which I change to suit the use
 
 My program Implements a simple color scheme as to better influence the user who is in charge of the book inventory system app
 
+I also made sure to create this with only a simple UI
