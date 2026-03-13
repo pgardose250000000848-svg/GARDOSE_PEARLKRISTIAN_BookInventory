@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,
 initial-scale=1.0">
-<title>@yield('title', 'Book Inventory') — BookInventory</title>
+<title>@yield('title', 'Book Inventory') — Book Inventory</title>
 {{-- Bootstrap 5 CDN --}}
 <link
 href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/cs
@@ -37,7 +37,7 @@ bg-dark shadow-sm">
 <a class="navbar-brand" href="{{
 route('books.index') }}">
 <i class="bi bi-book-half
-me-2"></i>BookInventory
+me-2"></i>Book Inventory
 </a>
 <button class="navbar-toggler" type="button"
 data-bs-toggle="collapse"
